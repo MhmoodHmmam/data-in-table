@@ -51,7 +51,7 @@ This application displays Users and Products data from the DummyJSON API with a 
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/MhmoodHmmam/data-in-table
    cd data-in-table
    ```
 
@@ -90,14 +90,6 @@ data-table-app/
 ├── package.json
 └── README.md
 ```
-
-## Technology Stack
-
-- **React**: ^18.2.0
-- **React Router DOM**: ^6.20.0 (Client-side routing)
-- **Axios**: ^1.6.2 (HTTP client)
-- **Context API**: State management
-- **DummyJSON API**: Data source
 
 ## Usage Guide
 
